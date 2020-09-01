@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/XDGFX/ultrasonics/master/ultrasonics/static/images/logo-small.svg)
+<br>
 
   * [Home](https://github.com/XDGFX/ultrasonics/wiki)
   * [Writing a Plugin](https://github.com/XDGFX/ultrasonics/wiki/Writing-a-Plugin)
