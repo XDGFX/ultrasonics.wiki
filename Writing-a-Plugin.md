@@ -1,8 +1,7 @@
-All plugins must follow the following structure:
+All plugins must follow the following naming convention:
 
 ```
-up_[name]/
-  up_[name].py
+up_[name].py
 ```
 
 The `up_` stands for ultrasonics plugin, and is needed for the plugin to be detected. The plugin [name] must match the plugin name inside the handshake.
