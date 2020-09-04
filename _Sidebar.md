@@ -1,4 +1,6 @@
-<br>
+<p align="center">
+  <img width="80" height="80" src="https://raw.githubusercontent.com/XDGFX/ultrasonics/master/ultrasonics/static/images/logo-icon.svg">
+</p>
 
   * [Home](https://github.com/XDGFX/ultrasonics/wiki)
   * [Writing a Plugin](https://github.com/XDGFX/ultrasonics/wiki/Writing-a-Plugin)
